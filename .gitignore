@@ -1,0 +1,7 @@
+build/
+*.o
+*.mod
+*.exe
+__pycache__/
+/*.svg
+/*.csv

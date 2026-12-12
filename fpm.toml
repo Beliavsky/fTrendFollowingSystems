@@ -1,0 +1,24 @@
+name = "ftrendfollowing"
+version = "0.1.0"
+license = "MIT"
+author = "Artur Sepp and Vladimir Lucic (Python trendfollowing); Fortran translation by Beliavsky"
+maintainer = "Beliavsky"
+copyright = "Copyright 2024-2026 Artur Sepp (trendfollowing); 2026 Beliavsky (Fortran translation)"
+description = "Fortran translation of TrendFollowingSystems: closed-form trend-following analytics, the European, American and TSMOM systems, return processes, PACF and ARFIMA estimation"
+homepage = "https://github.com/ArturSepp/TrendFollowingSystems"
+
+[build]
+auto-executables = false
+auto-examples = true
+auto-tests = true
+
+[library]
+source-dir = "src"
+
+[dependencies]
+fqis = { path = "../fQuantInvestStrats" }
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
